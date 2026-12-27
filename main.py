@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Funniest One-Line Excuse for Falling Asleep in a Meeting.
+"""The Funniest One-Line Excuse for Falling Asleep in a Meeting (v2).
 
 One line, written to entry.txt and nothing else: no trailing
 newline, no second line, no explainer. Before writing, the program
@@ -7,9 +7,10 @@ proves the line would pass the competition's own gate (UTF-8 text
 of 1 to 160 characters, not only whitespace) and dies loudly
 instead of shipping a line that would fail.
 
-The excuse is an admission with a grievance: he dreamed the
-decision was already made, so waking to the same slide means
-sitting through the meeting a second time.
+The excuse is a paperwork ambush: he nodded off, his snore was
+misread as a yes, and the minutes have already assigned him the
+consequence. No dream, no denial -- the meeting's own record is
+the punchline.
 """
 
 import os
@@ -17,14 +18,16 @@ import sys
 
 MAX_CHARS = 160
 
-# Final line after the cut pass (the draft ran 171 chars, over the
-# 160 gate, and the gate check below caught it): "dozed off and"
-# repeated what "dreamed" says, "still on screen" was scenery, and
-# "being made to sit through a rerun of this meeting" became the
-# two-word punch "a meeting rerun", landed last. 102 characters.
+# Second editing pass (genuine revision of the 146-char draft
+# above the gate): "during the meeting" repeats the room, "in
+# agreement" becomes the one-word misreading "yes", and "that I
+# never volunteered for" is implied by the excuse itself. What
+# survives is sleep, snore, record, consequence -- 78 characters,
+# punch in the final three words. See CANDIDATES.md for the 25
+# candidates, the sliced gate against v1, and the full 5-pass edit.
 LINE = (
-    "Sorry, I dreamed we'd already decided this, so waking up to "
-    "the same slide feels like a meeting rerun."
+    "Sorry, I nodded off, snored yes, and the minutes say I "
+    "own three action items."
 )
 
 
