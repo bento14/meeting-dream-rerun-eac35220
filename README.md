@@ -10,20 +10,22 @@ Entry for the make.fun bounty
 ## The entry
 
 ```
-Sorry, I dreamed we'd already decided this, so waking up to the same slide feels like a meeting rerun.
+Sorry, I nodded off, snored yes, and the minutes say I own three action items.
 ```
 
-One line, 102 characters. `main.py` writes exactly that line to
+One line, 78 characters. `main.py` writes exactly that line to
 `/output/entry.txt` — no trailing newline, no second line — after
 checking it against the competition's own gate (UTF-8 text of
 1–160 characters, not only whitespace).
 
 ## Why this line
 
-Most excuses deny the sleep. This one admits it and files a
-complaint: in the dream, the meeting already reached its decision,
-so waking to the same slide means sitting through it a second
-time. "The same slide" is the concrete waking-up scene; "a meeting
-rerun" is the twist, landed in the final two words. It is short
-enough to blurt the second your eyes open, which is when an excuse
-has to work.
+Most excuses deny the sleep or blame a dream. This one admits it
+and discovers the damage is already documented: the snore was
+misread as a yes, the minutes recorded it, and the consequence —
+three action items — is waiting in the final three words. It is
+meeting-specific (only this room has minutes and action items),
+physical (the snore), and short enough to blurt the second your
+eyes open, which is when an excuse has to work. `CANDIDATES.md`
+records the 25 candidates, the sliced gate against the previous
+version, and the edit passes that produced the final line.
