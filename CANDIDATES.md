@@ -1,106 +1,141 @@
-# Candidates — excuse for falling asleep in a meeting
+# Candidates v2 — excuse for falling asleep in a meeting
 
 Skill: copywriter (write 25, winners hide in 15-25, clarity over
 cleverness, 5-pass edit, cut 25%) + eval-frameworks (rubric sliced
-by criterion, never aggregate-only).
+by criterion, never aggregate-only; regression gate vs v1).
 Why: one-liner judged pairwise on premise + one concrete twist in a
 single read; copywriter supplies volume-then-cut, eval-frameworks
-supplies the sliced head-to-head gate.
+supplies the sliced head-to-head gate against the dropped v1.
+Both SKILL.md read fully; methodology only, no scripts, no
+credential requests — security check passed.
 
-Judge criteria in order (RULES.txt):
-1. Funny one-line excuse for falling asleep in a meeting at work.
+Judge criteria in order (fresh kit RULES.txt, read 2026-12-27):
+1. Funny one-line excuse for falling asleep in a meeting at work;
+   off-subject loses to any on-subject line.
 2. Joke lands: sharp twist / misdirection / absurd waking detail.
 3. Sounds like something a real person blurts when caught dozing.
 4. Fresh, not a tired office cliche.
 5. Clean, short, everyday; no convoluted setup.
 Gate: /output/entry.txt UTF-8, 1-160 chars, not only whitespace.
-Free verified: makefun fee show -> no_entry_fee. Paid places 5.
-Deadline 2026-12-27 15:35 WIB (08:35Z approx per brief).
+Free verified fresh: makefun fee show -> no_entry_fee (free).
+Paid places 5 ($0.73/$0.50/$0.35/$0.25/$0.17). Max 5/day, latest
+counts. Final/deadline 2026-12-27T08:35Z = 15:35 WIB.
+v1 01a2b2fc-555d-74e6-bb7c-fd22c5dcff16: r1 1129/1373 ->
+r2 1395/1630, score 400974 (dropped).
+v1 line: Sorry, I dreamed we'd already decided this, so waking up
+to the same slide feels like a meeting rerun.
 
-## Analysis 1 — criteria / judge
-Pairwise, no tie, margin-weighted. Criterion 1 is a gate in effect:
-off-subject loses to any on-subject line. So the line must admit
-sleep in the meeting inside the excuse itself ("Sorry, I dreamed…"
-+ waking detail), not merely be a workplace joke. Criterion 3
-punishes lines no caught worker would say (meta judge-talk,
-elaborate metaphors). Criterion 5 punishes setup length: punch
-must arrive by the final clause.
+## Analysis 1 — criteria / judge (why v1 scored ~40%)
+v1 is a wistful complaint, not a laugh: "dreamed we'd decided"
+needs a beat to parse, the twist ("meeting rerun") is mild, and
+nothing absurd happens to the speaker. Criterion 2 is where it
+bleeds — no physical waking detail, no consequence. Criterion 3
+also weak: nobody blurts a polished grievance on waking. v2 must
+put a concrete, embarrassing, instantly pictured event in the
+first clause and a consequence punch in the last words.
 
-## Analysis 2 — differentiation
-Avoided cliches the field will flood: "resting my eyes",
-"checking my eyelids for holes", "meditating / deep thinking",
-"buffering / software update / low battery", "power nap",
-"testing the chair", "dreaming about work" (flat), "my brain
-was on mute". Differentiator: a specific waking-up scene (same
-slide still up) plus a consequence twist (the meeting must now be
-sat through a second time) instead of a denial. Denials ("I wasn't
-asleep") are the most crowded frame; an apologetic admission with
-a grievance against reality is fresher and more blurt-able.
+## Analysis 2 — differentiation / winning pattern
+Field cliches to avoid (neighbours at r2 include "Buffering",
+"Dream Minutes"): resting my eyes, eyelids, buffering/rebooting,
+low battery, meditating/deep thinking, power nap, testing the
+chair, dreaming about work, brain on mute, circle back, deep
+dive, synergy. Also banned for v2: any dream premise (v1's).
+Fresh mechanism chosen: the meeting's own paperwork weaponised —
+a snore misread as consent and written into the minutes, which
+assigns real work. That is meeting-specific (only this room has
+minutes + action items), physical (snore), and consequential
+(three action items = the horror every worker recognises).
 
-## Analysis 3 — weaknesses
-- Dream-decided premise could read as not-an-excuse: mitigated by
-  opening "Sorry," and the waking slide anchoring the room.
-- "Rerun" alone is a common word: "meeting rerun" as the final
-  two words is the fresh compound; punch lands last.
-- Length: keep near 100 chars; every extra clause dulls criterion 5.
+## Analysis 3 — build weaknesses
+- "Snored yes" is compressed; risk it reads odd. Mitigation: it is
+  the absurd detail criterion 2 rewards, and "minutes" right after
+  explains the misreading without a setup clause.
+- No explicit "woke up": "nodded off" + apology + minutes already
+  reporting him places the blurt at the waking moment; adding
+  "woke up owning" was tested and dulled the punch (see gate).
+- Length: target <85 chars; tie-break is smaller bytes, and
+  criterion 5 punishes setup. Every word must be sleep, snore,
+  record, or consequence.
 
-## 25 candidates (copywriter volume pass)
+## 25 candidates (copywriter volume pass, no dream premise)
 1. Sorry, I wasn't asleep, I was resting my eyes until the agenda improved.
-2. I closed my eyes to visualize the roadmap and my brain took the scenic route.
-3. Sorry, I nodded so hard in agreement I briefly agreed with the floor.
-4. My apologies, I heard "deep dive" and my consciousness took it literally.
-5. I wasn't out, I was in a breakout room of one, and the breakout was unconsciousness.
-6. Sorry, I tried to rest my eyes for the slide transition and missed three fiscal quarters.
-7. My bad, I dreamed we solved this, so waking up to the same slide feels like a rerun.
-8. Sorry, I was listening so deeply I reached the part of my brain with no meetings in it.
-9. I dozed off agreeing with you; even my snore was a yes.
-10. Apologies, I closed my eyes to picture success and my brain rendered it in sleep mode.
-11. Sorry, this meeting followed me into a dream, and even there someone said, "Just one more thing."
-12. I wasn't sleeping, I was pre-reading tomorrow's meeting notes from inside a dream.
-13. My apologies, I nodded off mid-"synergy" and woke up fluent in corporate.
-14. Sorry, I was doing silent stakeholder alignment, with my pillow.
-15. I closed my eyes for the roadmap and woke up having taken a detour through REM.
-16. Apologies, my head hit the table in agreement before the rest of me could object.
-17. Sorry, I dreamed we'd already decided this, please don't make me sit through the same meeting twice.
-18. I wasn't asleep, I was waiting for my turn to speak and my brain queued itself offline.
-19. My bad, I heard "circle back" and went all the way around to tomorrow.
-20. Sorry, I was taking the minutes in my dream, and in that version we'd already adjourned.
-21. Apologies, I fell asleep taking notes and woke up with a doodle holding more action items than us.
-22. Sorry, I dozed off and dreamed of a shorter meeting; waking up here is the real jump scare.
-23. I wasn't out cold, I was rebooting after the phrase "quick sync" took forty minutes.
-24. Sorry, my brain filed this meeting under "later" and archived me with it.
-25. Apologies, I nodded in agreement so convincingly my body decided the meeting was over.
+2. Sorry, I nodded so hard in agreement I briefly agreed with the floor.
+3. Apologies, I dozed off during the "quick update" and woke up in Q3.
+4. Sorry, I fell asleep counting action items instead of sheep, and they kept assigning themselves to me.
+5. Sorry, I nodded off and woke up volunteering — please tell me I didn't agree to present this.
+6. My bad, I closed my eyes to picture the roadmap and woke up with my forehead in the minutes.
+7. Sorry, I dozed off and my head hit the table applauding a point nobody made.
+8. Apologies, I fell asleep taking notes; the page just says "zzzz" under Action Items.
+9. Sorry, I nodded off so hard my chin signed the attendance sheet.
+10. Sorry, I was awake until the slide numbers started counting me to sleep.
+11. My apologies, I dozed off agreeing and woke up in charge of the deadline.
+12. Sorry, I fell asleep and woke up clapping — I assume the budget finally passed.
+13. Sorry, I nodded off at "quick sync" and woke up three quarters later, still on slide two.
+14. Apologies, my chair reclined, my eyes closed, and my career briefly went on mute.
+15. Sorry, I dozed off and snored in agreement, so now I own the deadline.
+16. Sorry, I fell asleep listening so hard I heard the meeting in surround snore.
+17. My bad, I nodded yes in my sleep and my neck has been making commitments without me.
+18. Sorry, I dozed off, snored once, and the minutes now say I volunteered.
+19. Apologies, I closed my eyes for one slide and woke up as an agenda item.
+20. Sorry, I fell asleep and woke up nodding at my own snore like it had a point.
+21. Sorry, I nodded off and woke up owning three action items my neck signed me up for.
+22. My apologies, I dozed through the update and woke up as the update.
+23. Sorry, I fell asleep so quietly the minutes recorded it as consensus.
+24. Sorry, I nodded off, snored yes, and the minutes say I own three action items.
+25. Apologies, I dozed off and woke up with drool on the deck and three new deadlines.
 
 ## Sliced gate (eval-frameworks: slice, never aggregate-only)
-Shortlist: 3 (floor), 7/17 (dream-decided), 11 (one more thing),
-20 (dream minutes), 21 (doodle), 25 (body decided over).
-Scores /5 per criterion (subject, twist, blurt, fresh, clean):
-- 3:  5,4,4,4,5 — physical, punchy, but no waking scene.
-- 7:  5,5,5,4,4 — dream decided + same slide + rerun grievance.
-- 11: 5,5,4,5,4 — freshest, but setup longer, excuse thinner.
-- 17: 5,5,5,4,4 — plea form, very blurt-able, slightly long.
-- 20: 5,4,4,4,5 — clean, twist softer (adjourned).
-- 21: 5,4,3,5,3 — visual, but nobody blurts it whole.
-- 25: 5,4,4,3,5 — neat, "body decided" frame is familiar.
-Head-to-head 7 vs 11: 11 wins fresh, 7 wins blurt + excuse-shape
-(criteria 1+3 outrank 4). 7 vs 17: same premise; 7's "same slide"
-is the concrete waking detail criterion 2 asks for, 17's plea is
-warmer but vaguer. Winner: merge 7+17 — apology, dream-decided,
-same slide, meeting-rerun punch last.
+Shortlist: 2, 4, 11, 17, 18, 21, 23, 24.
+Scores /5 (subject, twist, blurt, fresh, clean):
+- 2:  5,4,4,4,5 — physical, but floor gag is generic room humour.
+- 4:  5,4,3,5,3 — fresh sheep swap, too long to blurt.
+- 11: 5,4,5,3,5 — clean, but "in charge of deadline" is familiar.
+- 17: 5,4,4,5,4 — neck commitments fresh, consequence vague.
+- 18: 5,5,5,5,5 — snore->minutes->volunteered, very clean.
+- 21: 5,5,4,5,4 — concrete three items + neck, slightly crowded.
+- 23: 5,4,3,5,5 — consensus witty, less blurt-able, no snore.
+- 24: 5,5,5,5,5 — 18's mechanism + 21's concrete consequence.
+Head-to-head 18 vs 24: 18 punch "volunteered" is one word and
+cleaner; 24 punch "own three action items" is a specific,
+dreaded consequence — criterion 2 (absurd detail) and relatability
+both stronger, at +6 chars. 24 wins.
+Head-to-head 24 vs v1 (regression gate, sliced):
+- Subject: tie, both admit sleep in a meeting.
+- Twist: v2 wins big — snore misread as "yes" + minutes assigning
+  work vs v1's mild rerun complaint; instant picture vs parse.
+- Blurt: v2 wins — short apology + what just happened; v1 is a
+  composed grievance.
+- Fresh: v2 wins — minutes/action-items mechanism vs dream frame
+  the field floods ("Dream Minutes" sits two places below v1).
+- Clean: v2 wins — 78 chars vs 102, punch in final three words.
+v2 beats v1 on 4 of 5 slices, ties the fifth. Gate passed.
 
 ## 5-pass edit (copywriter)
-Draft: "Sorry, I dozed off and dreamed we'd already made the
-decision, so waking up to the same slide still on screen feels
-like being made to sit through a rerun of this meeting."
-Pass 1 structure: apology -> dream -> waking -> punch. OK.
-Pass 2 cuts (-25%): drop "dozed off and" (dreamed implies it),
-"made the decision" -> "decided this", "still on screen" cut,
-"being made to sit through a rerun of this meeting" -> "a
-meeting rerun".
+Draft: "Sorry, I dozed off during the meeting and snored in
+agreement, and now the minutes say that I own three action items
+that I never volunteered for."
+Pass 1 structure: apology -> sleep -> snore -> record -> punch. OK.
+Pass 2 cuts (-25%+): drop "during the meeting" (room is given),
+"in agreement" -> "yes" (the misreading in one word), "now" and
+"that I never volunteered for" (implied by the excuse itself).
 Pass 3 clarity: a 12-year-old follows it in one read.
-Pass 4 voice (read aloud): comma before "so" gives the blurt pause.
-Pass 5 power: final words "meeting rerun" carry the twist; no
-adverb, no throat-clearing.
-Final (102 chars, verified by running main.py; the uncut draft was
-171 chars and the program's own gate check rejected it):
-Sorry, I dreamed we'd already decided this, so waking up to the same slide feels like a meeting rerun.
+Pass 4 voice (read aloud): two commas give the blurt its beats;
+"snored yes" lands as the absurd middle beat.
+Pass 5 power: final words "three action items" carry the dread;
+"own" is the corporate verb workers actually fear.
+Variants tested in pass 5: "minutes gave me" (active, but loses
+"own"); em-dash version (84 bytes, no gain); "woke up owning"
+(adds waking word, crowds the punch). Kept the 78-char form.
+Final (78 chars, verified by running main.py):
+Sorry, I nodded off, snored yes, and the minutes say I own three action items.
+
+## 3x file review (before submit)
+1. Compliance vs criteria/rules: one line, 78/160 chars, clean,
+   on-subject excuse, main.py writes only entry.txt, no network,
+   no secrets, MIT LICENSE present, badges in README.
+2. Entry-file contents: main.py LINE byte-checked against the
+   final above; gate self-check in code; run locally, output
+   inspected (no trailing newline).
+3. Package: README (badges + entry + why), LICENSE (MIT),
+   CANDIDATES.md (this file) pushed sequentially to the same
+   repo; fresh clone HEAD verified before bundle/submit.
